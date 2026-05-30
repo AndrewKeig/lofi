@@ -1,0 +1,7 @@
+# Generated audio
+output/
+output-*/
+
+# Optional: keep large source files local only (uncomment if needed)
+# samples/*
+# !samples/.gitkeep
