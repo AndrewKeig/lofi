@@ -5,3 +5,9 @@ output-*/
 # Optional: keep large source files local only (uncomment if needed)
 # samples/*
 # !samples/.gitkeep
+
+# System / tool files
+.DS_Store
+.claude/
+__pycache__/
+*.pyc
