@@ -30,8 +30,8 @@ from pathlib import Path
 # ---------------------------------------------------------------------------
 BIT_DEPTH = 12  # Quantizer depth in bits (typical range: 6..12; lower = dirtier).
 BITRATE = "64k"  # Encoder bitrate (typical range: 32k..128k; lower = smaller/grittier).
-OUTPUT_EXT = ".mp3"
-OUTPUT_CODEC = "libmp3lame"  # use "libvorbis" with OUTPUT_EXT = ".ogg"
+OUTPUT_EXT = ".wav"
+OUTPUT_CODEC = "pcm_s16le"  # use "libmp3lame" with OUTPUT_EXT = ".mp3"
 INPUT_DIR = Path(__file__).resolve().parent / "samples"
 OUTPUT_DIR = Path(__file__).resolve().parent / "output"
 TARGET_SAMPLE_RATE: int | None = None  # Output sample rate Hz (typical range: 11025..44100; None = keep source).

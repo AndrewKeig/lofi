@@ -17,7 +17,7 @@ cd /path/to/audio-plugins/lofi
 python3 convert_to_12bit.py
 ```
 
-Defaults: 12-bit crush · 64k MP3 · `samples/` → `output/` · all CPU cores used in parallel.
+Defaults: 12-bit crush · WAV (pcm_s16le) · `samples/` → `output/` · all CPU cores used in parallel.
 
 ---
 
@@ -46,9 +46,9 @@ lofi/
 | `--crunch-gain` | `1.2` | Pre-quantize drive (1.0–2.0; higher = more clipping) |
 | `--crunch-mode` | `truncate` | `truncate` (harsher) or `round` (smoother) |
 | `--sample-rate` | source | Resample Hz (e.g. `32000`, `22050`) |
-| `--codec` | `libmp3lame` | ffmpeg audio codec |
-| `--ext` | `.mp3` | Output file extension |
-| `-b`, `--bitrate` | `64k` | Encoder bitrate |
+| `--codec` | `pcm_s16le` | ffmpeg audio codec |
+| `--ext` | `.wav` | Output file extension |
+| `-b`, `--bitrate` | `64k` | Encoder bitrate (ignored for PCM codecs) |
 
 ### Dirty FX (also enabled by `--dirty`)
 
@@ -149,7 +149,7 @@ python3 convert_to_12bit.py \
 
 ### Default (smallest files)
 
-No extra flags — `samples/` → `output/` as 12-bit 64k MP3.
+No extra flags — `samples/` → `output/` as 12-bit WAV.
 
 ```bash
 python3 convert_to_12bit.py
